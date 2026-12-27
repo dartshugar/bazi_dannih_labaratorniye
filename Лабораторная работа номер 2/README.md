@@ -39,7 +39,7 @@
 
 Проверены определения таблиц в `sqlite_master`, сведения `PRAGMA table_info`, `PRAGMA foreign_key_list` и `PRAGMA index_list`. Эти команды позволяют просмотреть определения таблиц, обязательность полей, внешние ключи и индексы.
 
-![Рисунок 1 — Проверка наличия ограничений в таблицах базы данных](./01_constraints_audit.png)
+![Рисунок 1 — Проверка наличия ограничений в таблицах базы данных](./screenshots/01_constraints_audit.png)
 
 ## 5. Создание новой таблицы
 
@@ -53,7 +53,7 @@ CREATE TABLE lab2_temp (
 );
 ```
 
-![Рисунок 2 — Результат выполнения CREATE TABLE](./02_create_table.png)
+![Рисунок 2 — Результат выполнения CREATE TABLE](./screenshots/02_create_table.png)
 
 ## 6. Добавление нового столбца
 
@@ -64,7 +64,7 @@ ALTER TABLE lab2_temp
 ADD COLUMN temp_note TEXT NOT NULL DEFAULT 'Нет примечания';
 ```
 
-![Рисунок 3 — Результат выполнения ALTER TABLE ADD COLUMN](./03_add_column.png)
+![Рисунок 3 — Результат выполнения ALTER TABLE ADD COLUMN](./screenshots/03_add_column.png)
 
 ## 7. Удаление второго столбца
 
@@ -75,7 +75,7 @@ ALTER TABLE lab2_temp
 DROP COLUMN temp_name;
 ```
 
-![Рисунок 4 — Результат выполнения ALTER TABLE DROP COLUMN](./04_drop_column.png)
+![Рисунок 4 — Результат выполнения ALTER TABLE DROP COLUMN](./screenshots/04_drop_column.png)
 
 ## 8. Удаление всей таблицы
 
@@ -85,7 +85,7 @@ DROP COLUMN temp_name;
 DROP TABLE lab2_temp;
 ```
 
-![Рисунок 5 — Результат выполнения DROP TABLE](./05_drop_table.png)
+![Рисунок 5 — Результат выполнения DROP TABLE](./screenshots/05_drop_table.png)
 
 ## 9. Проверка результата и ссылочной целостности
 
@@ -99,7 +99,7 @@ WHERE type = 'table' AND name = 'lab2_temp';
 PRAGMA foreign_key_check;
 ```
 
-![Рисунок 6 — Результат контрольной проверки](./06_foreign_key_check.png)
+![Рисунок 6 — Результат контрольной проверки](./screenshots/06_foreign_key_check.png)
 
 ## 10. Вывод
 
